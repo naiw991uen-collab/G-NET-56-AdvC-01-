@@ -27,6 +27,18 @@
             //Console.WriteLine(container1.Get(1));
 
             #endregion
+
+            #region Question 3
+
+            // Generic classes can have multiple type parameters. Common examples: Dictionary<TKey, TValue>, Tuple<T1, T2>
+
+            //Pair<string, int> pair = new Pair<string, int>("Nasr", 23);
+            //Console.WriteLine(pair);
+
+
+            #endregion
+
+
         }
     }
 }
