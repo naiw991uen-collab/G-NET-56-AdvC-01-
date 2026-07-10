@@ -38,6 +38,18 @@
 
             #endregion
 
+            #region Question 4
+
+            //  A generic method declares its own type parameter(s). It can exist in both generic and non-generic classes. The compiler often infers the type argument.
+
+            //int X = 10;
+            //int Y = 20;
+            //Utitlity.Swap<int>(ref X, ref Y);
+            //Console.WriteLine($"X = {X} , Y = {Y}");
+
+
+            #endregion
+
 
         }
     }
