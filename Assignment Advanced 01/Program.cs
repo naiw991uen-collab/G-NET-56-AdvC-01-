@@ -50,6 +50,15 @@
 
             #endregion
 
+            #region Question 5
+
+            //int[]  ints = { 1, 2, 3, 7,65,43,10};
+            //int max =FindMaximum.FindMax(ints);
+            //Console.WriteLine(max);
+
+
+            #endregion
+
 
         }
     }
