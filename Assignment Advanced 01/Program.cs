@@ -1,7 +1,4 @@
-﻿using System.Numerics;
-using System.Timers;
-
-namespace Assignment_Advanced_01
+﻿namespace Assignment_Advanced_01
 {
     internal class Program
     {
@@ -12,6 +9,22 @@ namespace Assignment_Advanced_01
             // A generic class uses type parameters that are replaced with actual types when you create an instance.The type parameter `T` acts as a placeholder.
             // use generics because Compile-time type checking, No boxing/unboxing for value types, One implementation for all types and Better IDE support and discovery
 
+
+            #endregion
+
+            #region Question 2
+
+            //Container<string> container = new Container<string>();
+            //container.Add("Hello");
+            //container.Add("World");
+            //Console.WriteLine(container.Get(0));
+            //Console.WriteLine(container.Get(1));
+
+            //Container<int> container1 = new Container<int>();
+            //container1.Add(10);
+            //container1.Add(20);
+            //Console.WriteLine(container1.Get(0));
+            //Console.WriteLine(container1.Get(1));
 
             #endregion
         }
