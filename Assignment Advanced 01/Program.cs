@@ -160,6 +160,12 @@
             //Console.WriteLine(safeList[2]);
 
             #endregion
+
+            #region Question 15
+
+            // Covariance allows you to use a more derived type than originally specified. Marked with out keyword. T can only appear in output positions.
+
+            #endregion
         }
     }
 }
