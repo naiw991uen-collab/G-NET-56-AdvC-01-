@@ -181,6 +181,12 @@
 
 
             #endregion
+
+            #region Question 18
+
+            // Each closed generic type has its own copy of static fields. List<int> and List<string> have separate static data!
+
+            #endregion
         }
     }
 }
