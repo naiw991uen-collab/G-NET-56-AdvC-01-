@@ -127,6 +127,18 @@
 
 
             #endregion
+
+            #region Question 12
+
+            // You can combine multiple constraints for a single type parameter, and have different constraints for different type parameters.
+
+            EntityManager<Product> entityManager = new EntityManager<Product>();
+
+            Product product = entityManager.CreateAndSave();
+
+            Console.WriteLine($"Product Name: {product.Name}");
+            Console.WriteLine($"Product Price: {product.Price}");
+            #endregion
         }
     }
 }
