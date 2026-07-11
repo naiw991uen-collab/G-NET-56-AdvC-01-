@@ -115,6 +115,18 @@
 
             #endregion
 
+            #region Question 11
+
+            // The base class constraint in generic programming (e.g., C#) restricts a generic type parameter so that the type argument must be, or derive from, a specific base class. This ensures that whatever type is used for T,
+            // it will have access to the members (properties, methods, fields) defined in that base class.
+
+            //AnimalShelter<Dog> animalShelter = new AnimalShelter<Dog>();
+            //animalShelter.AddAnimal(new Dog { Name = "Alex" });
+            //animalShelter.ShowAnimalSound();
+
+
+
+            #endregion
         }
     }
 }
