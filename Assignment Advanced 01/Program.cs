@@ -80,6 +80,18 @@
 
             #endregion
 
+            #region Questoin 8
+
+            // where T : class restricts T to reference types only. This allows T to be null and enables reference comparison.
+
+            //ContainerClass<Person> container = new ContainerClass<Person>();
+            //container.SetItem(new Person { Name = "Nasr"});
+            //container.ShowItem();
+
+
+            #endregion
+
+
         }
     }
 }
