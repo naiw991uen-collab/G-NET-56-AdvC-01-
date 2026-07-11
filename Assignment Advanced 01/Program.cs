@@ -147,6 +147,19 @@
 
 
             #endregion
+
+            #region Question 15
+
+            //SafeList<int> safeList = new SafeList<int>();
+            //safeList.Add(10);
+            //safeList.Add(20);
+            //safeList.Add(30);
+
+            //Console.WriteLine(safeList[1]);
+            //Console.WriteLine(safeList[10]);
+            //Console.WriteLine(safeList[2]);
+
+            #endregion
         }
     }
 }
