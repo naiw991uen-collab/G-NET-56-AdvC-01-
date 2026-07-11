@@ -101,6 +101,20 @@
 
             #endregion
 
+            #region Question 10
+
+            // where T : IInterface requires T to implement a specific interface. This enables calling interface methods on type parameter.
+
+            //int[] numbers = { 1, 2, 3, 7, 5 };
+            //Console.WriteLine("Before Sort: " + string.Join(", ", numbers));
+
+            //Sorter<int> sorter = new Sorter<int>();
+            //sorter.BubbleSort(numbers);
+            //Console.WriteLine("After Sort:  " + string.Join(", ", numbers));
+
+
+            #endregion
+
         }
     }
 }
