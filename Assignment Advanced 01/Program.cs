@@ -91,6 +91,15 @@
 
             #endregion
 
+            #region Question 9
+
+            //where T : new () requires T to have a public parameterless constructor.This allows you to create instances of T inside the generic code.
+
+            //Car car = Factory<Car>.CreateInstance();
+            //car.Model = "BMW";
+            //Console.WriteLine($"Model:  {car.Model}");
+
+            #endregion
 
         }
     }
