@@ -132,12 +132,20 @@
 
             // You can combine multiple constraints for a single type parameter, and have different constraints for different type parameters.
 
-            EntityManager<Product> entityManager = new EntityManager<Product>();
+            //EntityManager<Product> entityManager = new EntityManager<Product>();
 
-            Product product = entityManager.CreateAndSave();
+            //Product product = entityManager.CreateAndSave();
 
-            Console.WriteLine($"Product Name: {product.Name}");
-            Console.WriteLine($"Product Price: {product.Price}");
+            //Console.WriteLine($"Product Name: {product.Name}");
+            //Console.WriteLine($"Product Price: {product.Price}");
+            #endregion
+
+            #region Question 13
+
+            // default(T) or default returns the default value for type T: null for reference types, 0/false for value types.
+
+
+
             #endregion
         }
     }
