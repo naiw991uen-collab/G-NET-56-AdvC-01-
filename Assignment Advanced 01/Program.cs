@@ -1,4 +1,7 @@
-﻿namespace Assignment_Advanced_01
+﻿using System.Data;
+using System.Reflection;
+
+namespace Assignment_Advanced_01
 {
     internal class Program
     {
@@ -187,6 +190,22 @@
             // Each closed generic type has its own copy of static fields. List<int> and List<string> have separate static data!
 
             #endregion
-        }
+
+            #region Question 19
+
+            // Generic classes can inherit from other generic or non-generic classes.
+            // Several patterns are possible:
+
+            // 1.Closed constructed base class - specifying a concrete type:
+            // public class CarRepository : Repository<Car> { }
+
+            // 2. Open generic derived class - passing the type parameter along:
+            // public class LoggingRepository<T> : Repository<T> { }
+
+            // 3. Constrained derived class - adding extra constraints:
+            // public class AnimalRepository<T> : Repository<T> where T : Animal { }
+
+            #endregion
+    }
     }
 }
