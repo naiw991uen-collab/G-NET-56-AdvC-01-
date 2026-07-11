@@ -206,6 +206,24 @@ namespace Assignment_Advanced_01
             // public class AnimalRepository<T> : Repository<T> where T : Animal { }
 
             #endregion
-    }
+
+            #region Question 20
+
+            //Cache<string, string> cache = new Cache<string, string>(TimeSpan.FromSeconds(3));
+
+            //cache.Add("user1", "Alice");
+            //cache.Add("user2", "Bob", TimeSpan.FromSeconds(10));   
+
+            //Console.WriteLine(cache.Get("user1"));       
+            //Console.WriteLine(cache.Contains("user1"));  
+
+            //Console.WriteLine("Waiting 4 seconds...");
+            //Thread.Sleep(4000);
+
+            //Console.WriteLine(cache.Contains("user1"));  
+            //Console.WriteLine(cache.Get("user1") ?? "Not Found");   
+
+            #endregion
+        }
     }
 }
