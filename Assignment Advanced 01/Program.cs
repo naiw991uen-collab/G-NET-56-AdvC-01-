@@ -59,6 +59,15 @@
 
             #endregion
 
+            #region Question 6
+
+            //Generic interfaces define contracts with type parameters.Classes implementing them specify the actual types.
+
+
+
+
+
+            #endregion
 
         }
     }
