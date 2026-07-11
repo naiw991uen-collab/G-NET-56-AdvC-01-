@@ -69,6 +69,17 @@
 
             #endregion
 
+            #region Question 7
+
+            //where T : struct restricts T to value types only. Useful when you need value semantics (copy, no null).
+
+            //int[]  ints = { 1, 2, 3 };
+            //Console.WriteLine("Before Reset: " + string.Join(", ", ints));
+            //Helper.ResetArray(ints);
+            //Console.WriteLine("After Reset: " + string.Join(", ", ints));
+
+            #endregion
+
         }
     }
 }
